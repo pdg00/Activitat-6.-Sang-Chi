@@ -1,0 +1,137 @@
+* {
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+body {
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+
+
+
+
+header {
+    margin-top: 20px;
+    background-color: black;
+    margin-bottom: 20px;
+}
+
+main {
+    background-color: black;
+  
+}
+
+.titulo {
+    font-size: 400%;
+    color: rgb(241, 229, 3);
+    font-weight: bold;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.marvel {
+    width: 820px;
+    height: auto;
+}
+
+h3 {
+    font-size: 270%;
+    color: blanchedalmond;
+    font-weight: bolder;
+    letter-spacing: 3px;
+}
+
+.info {
+    font-size: 130%;
+    display: block;
+    color: rgb(233, 231, 231);
+    margin-top: 30px;
+    margin-inline: auto;
+    width: 90%;
+}
+
+h2 {
+    padding-top: 30px;
+    color: rgb(233, 231, 231);
+    font-size: 200%;
+    margin-bottom: 70px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.compra {
+    background-color: rgb(211, 39, 39);
+    margin: 0px 300px;
+    border: solid 5px rgb(214, 119, 30);
+    color: rgb(233, 231, 231);
+    font-size: 200%;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+}
+
+
+.trailer {
+    background-color: rgb(211, 39, 39);
+    margin: 30px 300px;
+    border: solid 5px rgb(214, 119, 30);
+    color: rgb(233, 231, 231);
+    font-size: 200%;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+}
+
+.separacion{
+    margin-top: 40px;
+}
+
+
+.accion{
+color: rgb(233, 231, 231);
+font-size: 400%;
+margin-top: 40px;
+margin-bottom: 20px;
+}
+
+.extra{
+color: rgb(233, 231, 231);
+font-size: 130%;
+margin-top: 20px;
+line-height: 1.5;
+}
+
+.descubre{
+    background-color: rgb(211, 39, 39);
+    margin: 50px 300px 75px;
+    border: solid 5px rgb(214, 119, 30);
+    color: rgb(233, 231, 231);
+    font-size: 200%;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+}
+
+.imgFinal1{
+width: 180px;
+}
+
+
+.imgFinal2{
+width: 180px;
+border-left: 2px solid white;
+}
+
+.main2{
+background-color: white;
+text-align: justify;
+font-size: large;
+color: rgb(80, 80, 80);
+padding-top: 20px;
+
+}
